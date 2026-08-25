@@ -47,44 +47,42 @@
 ## 🚀 Featured Projects
 
 ### 🌦️ National Weather Intelligence
-A big-data-ready weather intelligence platform built around real-time event ingestion, spatial analytics, and AI-assisted insights.
+**Java 21 • Spring Boot • Apache Kafka • PostgreSQL • JPA/Hibernate • Maven • Docker**
+
+A backend platform for ingesting and processing weather and citizen-reported events through REST APIs.
 
 **Highlights:**
-- Java 21 + Spring Boot backend with PostgreSQL
-- REST APIs with validation, exception handling, and health monitoring
-- Apache Kafka ingestion pipeline with state/city-based partition keys
-- Kafka producer/consumer workflow for asynchronous event processing
-- React + GIS dashboard with live weather reports and spatial visualization
+- Built a Java 21 + Spring Boot backend for weather and citizen-reported event ingestion.
+- Implemented Kafka producers and consumers with state/city-based partition keys and consumer groups for asynchronous processing.
+- Added duplicate-event handling and PostgreSQL persistence using Spring Data JPA.
+- Implemented request validation, centralized exception handling, health monitoring, and automated backend testing.
 
 🔗 [Repository](https://github.com/muskanv26/national-weather-intelligence)
 
-### 🧠 Nexora
-An engineering growth platform designed to analyze GitHub activity, DSA progress, resumes, and career goals to generate actionable software-engineering readiness insights.
+### 🚀 Nexora
+**Java • Spring Boot • PostgreSQL • JPA/Hibernate • Maven • Docker**
 
-**Focus:** modular architecture, engineering-readiness workflows, system design, and production-oriented development.
+A modular backend platform for managing structured learning roadmaps, milestones, and task-level progress.
+
+**Highlights:**
+- Designed RESTful APIs using layered architecture across controllers, services, repositories, DTOs, and domain entities.
+- Built reusable persistence and auditing foundations using JPA and UUID-based entities.
+- Added centralized exception handling and request validation.
+- Integrated API documentation and Spring Boot Actuator monitoring.
 
 🔗 [Repository](https://github.com/muskanv26/nexora)
 
-### 📄 Resume AI
-An AI-powered resume analysis platform focused on ATS evaluation, document parsing, and actionable resume feedback.
+### 🤖 AI Interview Agent
+**Java 21 • Spring Boot 3 • PostgreSQL • JPA/Hibernate • Spring Security**
+
+A backend platform for technical interview sessions, question management, candidate responses, and evaluation workflows.
 
 **Highlights:**
-- Resume parsing and OCR fallback
-- ATS-oriented scoring and analysis
-- AI-generated improvement suggestions
-- Backend API architecture
+- Designed the application as a modular monolith with separate domain, application, infrastructure, and API concerns.
+- Implemented backend services using Spring Boot, JPA/Hibernate, PostgreSQL, REST APIs, and Spring Security.
+- Structured workflows for interview sessions, questions, candidate responses, and evaluation.
 
-🔗 [Repository](https://github.com/muskanv26/resume-ai)
-
-### 📰 Fake News Generator & Detector
-Generative AI / NLP project developed during my IBM Generative AI internship.
-
-**Highlights:**
-- GPT-2-based headline generation
-- BERT-based fake/real news classification
-- NLP preprocessing and model inference pipeline
-
-🔗 [Repository](https://github.com/muskanv26/fake-news-generator-detector)
+🔗 [Repository](https://github.com/muskanv26/ai-interview-resume-suite)
 
 ## 🧠 DSA & Problem Solving
 
